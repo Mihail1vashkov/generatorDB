@@ -1,0 +1,22 @@
+# created by virtualenv automatically
+# Создаем .gitignore для Python проекта
+@"
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+.vscode/
+.idea/
+*.sqlite
+*.db
+.DS_Store
+*.log
+"@ | Out-File -FilePath .gitignore -Encoding utf8
